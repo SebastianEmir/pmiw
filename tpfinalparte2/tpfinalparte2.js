@@ -2,8 +2,6 @@
 // tp final parte 2 
 //comision 1
 //libro horacio quiroga hecho en la parte de la novela visual donde pelean contra el buque de guerra empieza el minijuego
-//https://youtu.be/uQTP6hEfr-o
-//no pudimos hacer mas corto el video 
 
 //variables
 let juego;   ////sketch
